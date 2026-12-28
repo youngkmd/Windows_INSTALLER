@@ -63,8 +63,8 @@ CheckFirstRun_true() {
 # Why is this function designed? The purpose is to better understand the functions that users like to use, and to further optimize the functions and launch more functions that meet user needs.
 # The full text can be searched for the send_stats function call location. It is transparent and open source. If you have any concerns, you can refuse to use it.
 
-TG_BOT_TOKEN="9162089668:AAGbJ_S_R_cur41_w1bXqEAXsFuZzzvMpX8"   
-TG_CHAT_ID="8425986907"                                            
+TG_BOT_TOKEN=""   
+TG_CHAT_ID=""                                            
 ENABLE_STATS="true"
 
 send_stats() {
